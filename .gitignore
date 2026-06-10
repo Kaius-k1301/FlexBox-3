@@ -1,0 +1,28 @@
+# Arquivos de Editor e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Arquivos de Sistema Operacional
+*.log
+
+# Dependências de Node.js (se usar npm/yarn)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Arquivos de Build/Compilação
+dist/
+build/
+
+# Arquivos Temporários
+*.tmp
+*.temp
+
+# Variáveis de Ambiente
+.env
+.env.local
